@@ -1,17 +1,3 @@
-DTC 338: Special Topics in Digital Technology and Culture: “Maker Culture: Design at the Intersection of Material and Digital Practice” 
-
-Spring, 2015
-3 units
-Friday, 2:10-4:40PM
-Multimedia Classroom Building 111
-Professor Travis Feldman
-travis.feldman@gmail.com
-Office: VMMC 211A
-Office Hours:  Friday 11:30-12:30 and by appointment 
-
-Course website: github.com/moleculesynth/makerculture2015
-Course mailing list: https://groups.google.com/d/forum/maker_culture_dtc338
-
 Course Description
 This course is an undergraduate-level hands-on introduction to Maker Culture. 
 
