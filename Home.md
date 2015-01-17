@@ -1,3 +1,5 @@
 This is the Wiki for DTC-338, an undergraduate-level hands-on introduction to Maker Culture. 
 
-Our class is a makers’ workshop, a design lab, and a creative-programming studio, intended to provide a supporting framework for students’ research and development as they build ambitious projects of their own design.    
+Our class is a makers’ workshop, a design lab, and a creative-programming studio, intended to provide a supporting framework for students’ research and development as they build ambitious projects of their own design.
+
+Hello from Alan McGinnis    
