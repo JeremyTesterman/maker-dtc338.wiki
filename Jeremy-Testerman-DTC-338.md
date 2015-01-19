@@ -1,0 +1,1 @@
+Hi guys this is Jeremy from DTC 338. I am excited for all the things we will end up making. Although I must say I am a little intimidated by some of you guys. See I am have never "invented" anything before. Well here is to a great semester! 
