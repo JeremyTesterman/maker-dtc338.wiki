@@ -15,4 +15,3 @@ Hello from Rosemary Nielson
 Hola from Suhaily Erkkila
 
 Buenas Noches from Jeremy Testerman
-Hello
